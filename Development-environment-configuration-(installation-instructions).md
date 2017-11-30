@@ -1,0 +1,1 @@
+Chromattis is built with React and create-react-app. It will require an installation of NodeJS.
