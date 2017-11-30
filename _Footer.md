@@ -1,1 +1,1 @@
-© 2017 by Andre Stackhouse
+[© 2017 by Andre Stackhouse](https://captainstack.github.io/public-stackhouse/)
