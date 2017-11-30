@@ -1,1 +1,1 @@
-Footer
+© 2017 by Andre Stackhouse
